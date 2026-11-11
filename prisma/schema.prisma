@@ -1,0 +1,122 @@
+// FROZEN for the dojo. Every table that the 8 features need is already here.
+// A change goes through the facilitator and a new ADR (see docs/adr/0002).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ── People ────────────────────────────────────────────────────────────────
+
+model User {
+  id             String          @id
+  name           String
+  email          String          @unique
+  role           String          @default("employee") // employee | manager | admin — see src/lib/roles.ts
+  team           String
+  managerId      String?
+  manager        User?           @relation("reports", fields: [managerId], references: [id])
+  reports        User[]          @relation("reports")
+  allowanceDays  Int             @default(25) // paid leave days per year
+  ownedApps      App[]           @relation("owner")
+  accesses       Access[]        @relation("holder")
+  grants         Access[]        @relation("grantor")
+  accessRequests AccessRequest[] @relation("requester")
+  accessDecided  AccessRequest[] @relation("accessDecider")
+  leaves         Leave[]         @relation("taker")
+  leaveDecided   Leave[]         @relation("leaveDecider")
+  signIns        SignIn[]
+  authCodes      AuthCode[]
+}
+
+// ── Feature 1 · SSO ──────────────────────────────────────────────────────
+
+// One-time code that the identity provider gives back to the app after sign-in.
+model AuthCode {
+  code      String    @id
+  userId    String
+  user      User      @relation(fields: [userId], references: [id])
+  expiresAt DateTime
+  usedAt    DateTime?
+}
+
+model SignIn {
+  id     String   @id @default(cuid())
+  userId String
+  user   User     @relation(fields: [userId], references: [id])
+  at     DateTime @default(now())
+  method String   // sso | dev
+}
+
+// ── SaaS catalog and access ───────────────────────────────────────────────
+
+model App {
+  id               String          @id
+  name             String
+  category         String          // see src/lib/catalog.ts
+  description      String
+  url              String
+  seats            Int?            // null = unlimited
+  requiresApproval Boolean         @default(true)
+  ownerId          String
+  owner            User            @relation("owner", fields: [ownerId], references: [id])
+  accesses         Access[]
+  requests         AccessRequest[]
+}
+
+// A person can use an app. Revoked = revokedAt is set; the row stays for the audit.
+model Access {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation("holder", fields: [userId], references: [id])
+  appId       String
+  app         App       @relation(fields: [appId], references: [id])
+  grantedById String
+  grantedBy   User      @relation("grantor", fields: [grantedById], references: [id])
+  grantedAt   DateTime  @default(now())
+  revokedAt   DateTime?
+}
+
+model AccessRequest {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation("requester", fields: [userId], references: [id])
+  appId       String
+  app         App       @relation(fields: [appId], references: [id])
+  reason      String
+  status      String    @default("pending") // pending | approved | rejected | cancelled
+  createdAt   DateTime  @default(now())
+  decidedById String?
+  decidedBy   User?     @relation("accessDecider", fields: [decidedById], references: [id])
+  decidedAt   DateTime?
+  decisionNote String?
+}
+
+// ── Vacations ─────────────────────────────────────────────────────────────
+
+model Leave {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation("taker", fields: [userId], references: [id])
+  kind        String    // paid | rtt | unpaid | sick — see src/lib/leave.ts
+  startDate   DateTime  // first day off, 00:00 UTC
+  endDate     DateTime  // last day off, 00:00 UTC, inclusive
+  days        Int       // working days, computed with countWorkingDays()
+  note        String?
+  status      String    @default("pending") // pending | approved | rejected | cancelled
+  createdAt   DateTime  @default(now())
+  decidedById String?
+  decidedBy   User?     @relation("leaveDecider", fields: [decidedById], references: [id])
+  decidedAt   DateTime?
+}
+
+// A day nobody works: a public holiday or an office closure. Added by an admin.
+model Holiday {
+  id   String   @id @default(cuid())
+  date DateTime @unique // 00:00 UTC
+  name String
+}
