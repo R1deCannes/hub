@@ -5,9 +5,13 @@
 Mardi 24 novembre 2026 · 19h00–22h00 · en présentiel chez eXalt · 8 consultants (9 max)
 Animé par Jamil Al Shamaa — consultant produit eXalt, Head of Product chez Mobile Club Group.
 
-On construit ensemble **Hub**, le portail interne d'une société de conseil fictive :
-connexion SSO, catalogue des outils SaaS, demandes et gestion des accès, congés et
-calendrier d'équipe, tableau de bord admin. Un seul produit, un seul repo GitHub : chaque
+Le besoin : un login différent pour chaque outil, des liens éparpillés dans les favoris,
+personne ne sait qui a accès à quoi, ni qui est présent ou en congé.
+La solution qu'on construit ensemble : **Hub**, un portail employé dans l'esprit de Primo —
+connexion unique (SSO), catalogue des outils SaaS et lanceur de mes apps, demandes et suivi
+des accès, congés et calendrier d'équipe, tableau de bord admin. C'est une maquette : société
+fictive, aucun SaaS réellement connecté ; les décisions produit, elles, sont réelles.
+Un seul produit, un seul repo GitHub : chaque
 consultant construit une feature indépendante, du problème à la mise en ligne :
 base de connaissance, PRD, design, plan d'implémentation, implémentation, tests, revue,
 déploiement. Tout se fait dans Claude Code. Product builders, pas vibecoders.
