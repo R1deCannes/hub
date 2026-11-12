@@ -10,7 +10,7 @@ connexion SSO, catalogue des outils SaaS, demandes et gestion des accès, congé
 calendrier d'équipe, tableau de bord admin. Un seul produit, un seul repo GitHub : chaque
 consultant construit une feature indépendante, du problème à la mise en ligne :
 base de connaissance, PRD, design, plan d'implémentation, implémentation, tests, revue,
-déploiement. Tout se fait dans Claude Code. Builders, pas vibecoders.
+déploiement. Tout se fait dans Claude Code. Product builders, pas vibecoders.
 Pas besoin de savoir coder.
 
 **À envoyer avant le 24 novembre : ton nom d'utilisateur GitHub** (pour l'invitation au repo).
