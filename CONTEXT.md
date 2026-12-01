@@ -26,11 +26,15 @@ Nova Conseil is a fictional consulting firm. Hub is its employee portal.
 - **Catalog** — every app that Nova Conseil pays for.
 - **Seat** — one place on a paid app. A full app has no free seat.
 - **Access** — a person can use an app. **Granted** by an admin, **revoked** later. A revoked
-  access stays visible in the history.
-- **Access request** — a person asks for an access, with a **reason**. It is **pending**, then
-  **approved**, **rejected** (with a note) or **cancelled** by the person.
+  access stays visible in the history. An access is **active** until it is revoked.
+- **Access request** — a person asks for an access for themselves, with a **reason**. It is **pending**, then
+  **approved**, **rejected** (with a note) or **cancelled** by the person while it is pending.
+  A person has at most one pending access request per app, and none while they hold an active
+  access to it. Only the requester sees their own access requests; deciding them is an admin's job.
   _Avoid_: "ticket", "demand".
-- **Self-service app** — an app that needs no approval: an access request on it is approved at once.
+- **Self-service app** — an app that needs no approval: an access request on it is approved at once,
+  and the requester grants the access to themselves. A full self-service app is no exception: the
+  request stays pending.
 
 ## Vacations
 
@@ -48,5 +52,6 @@ Nova Conseil is a fictional consulting firm. Hub is its employee portal.
 ## Relationships
 
 - An **access request** that is **approved** creates one **access**.
-- A full app blocks an approval until an access is revoked.
+- A full app blocks an approval until an access is revoked. It does not block an access request.
+- A revoked access, a rejected or a cancelled access request does not stop a new access request.
 - A **holiday** added later does not change the leave days of an approved leave.
