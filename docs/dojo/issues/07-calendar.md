@@ -1,6 +1,6 @@
 # Feature 7 — Team calendar
 
-**Level:** intermediate · **Folder:** `src/features/calendar/` · **Shows on:** `/calendar` and the `WhoIsOff` slot on the home page
+**Folder:** `src/features/calendar/` · **Shows on:** `/calendar` and the `WhoIsOff` slot on the home page
 
 ## Friction
 A meeting is planned, then half of the team is on leave that week.

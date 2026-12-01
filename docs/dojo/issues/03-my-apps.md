@@ -1,6 +1,6 @@
 # Feature 3 — My apps launchpad
 
-**Level:** beginner · **Folder:** `src/features/my-apps/` · **Shows on:** `/my-apps` and the `MyAppsWidget` slot on the home page
+**Folder:** `src/features/my-apps/` · **Shows on:** `/my-apps` and the `MyAppsWidget` slot on the home page
 
 ## Friction
 On day one, a new joiner asks five people for the links of the tools they already have.

@@ -1,6 +1,6 @@
-# Feature 9 (spare) — Admin dashboard
+# Feature 9 — Admin dashboard
 
-**Level:** beginner · **Folder:** `src/features/dashboard/` · **Shows on:** `/admin`
+**Folder:** `src/features/dashboard/` · **Shows on:** `/admin`
 
 ## Friction
 The admin opens four pages every morning to know what waits for them.

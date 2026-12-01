@@ -1,6 +1,6 @@
 # Feature 4 — Access requests
 
-**Level:** intermediate · **Folder:** `src/features/access-requests/` · **Shows on:** the `RequestAccess` slot on `/apps/[id]` and `/requests`
+**Folder:** `src/features/access-requests/` · **Shows on:** the `RequestAccess` slot on `/apps/[id]` and `/requests`
 
 ## Friction
 Access is asked on Slack, in DMs, and gets lost. Nobody knows if it was seen.

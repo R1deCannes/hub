@@ -1,6 +1,6 @@
 # Feature 1 — Single sign-on with Nova ID
 
-**Level:** advanced · **Folder:** `src/features/sso/` · **Shows on:** `/login`, `/sso/authorize`, `/sso/callback`, `/logout`, the header account corner, every page (route guard)
+**Folder:** `src/features/sso/` · **Shows on:** `/login`, `/sso/authorize`, `/sso/callback`, `/logout`, the header account corner, every page (route guard)
 
 ## Friction
 Every tool has its own password. People reuse them, and nobody knows who still has a way in.

@@ -6,9 +6,8 @@
    `scripts/dojo-setup.sh <owner>/hub <github-user-1> … <github-user-8>`
    It creates the repo, the labels, the wayfinder map, the 9 feature issues,
    invites the consultants and protects `main`.
-2. Assign one feature per person, by level:
-   `gh issue edit <n> --repo <owner>/hub --add-assignee <github-user>`
-   Beginner: 2, 3 (and 9). Intermediate: 4, 5, 6, 7, 8. Advanced: 1 (SSO).
+2. One feature per person, drawn at random (see the comment "Owner" on each issue):
+   `gh issue edit <n> --repo <owner>/hub --add-assignee <github-user>` once they accept the invitation.
 3. Send `docs/dojo/PARTICIPANTS.md` with the invitation. Ask each person: "Have you
    ever used a terminal?" If most say no, use the solo variant (below).
 4. Optional dry run: one feature with the same prompts, on a clock.

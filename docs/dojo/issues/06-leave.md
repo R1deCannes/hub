@@ -1,6 +1,6 @@
 # Feature 6 — My vacations
 
-**Level:** intermediate · **Folder:** `src/features/leave/` · **Shows on:** `/leave` and the `LeaveSummary` slot on the home page
+**Folder:** `src/features/leave/` · **Shows on:** `/leave` and the `LeaveSummary` slot on the home page
 
 ## Friction
 People ask HR their balance by email, and fill a spreadsheet to take a day off.

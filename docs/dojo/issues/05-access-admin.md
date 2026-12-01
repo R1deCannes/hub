@@ -1,6 +1,6 @@
 # Feature 5 — Manage access
 
-**Level:** intermediate · **Folder:** `src/features/access-admin/` · **Shows on:** `/admin/access`
+**Folder:** `src/features/access-admin/` · **Shows on:** `/admin/access`
 
 ## Friction
 Seats are paid but nobody knows who uses them. Leavers keep their access for months.

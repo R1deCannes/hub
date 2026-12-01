@@ -1,6 +1,6 @@
 # Feature 8 — Vacations admin
 
-**Level:** intermediate · **Folder:** `src/features/leave-admin/` · **Shows on:** `/admin/leave`
+**Folder:** `src/features/leave-admin/` · **Shows on:** `/admin/leave`
 
 ## Friction
 Leave approvals live in mailboxes, and the office closure on 24 December is announced too late.

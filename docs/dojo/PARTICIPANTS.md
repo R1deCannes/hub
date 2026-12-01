@@ -33,6 +33,22 @@ npm install && npm run db:reset && npm run dev
 
 Check: http://localhost:3000 says "Hello Alice". If not, message the facilitator.
 
+## Who builds what (drawn at random)
+
+| Feature | Issue | Name | Owner | GitHub |
+|---|---|---|---|---|
+| 1 | #2 | Single sign-on with Nova ID | Axel L. | `axelarese` |
+| 2 | #3 | SaaS catalog | Aliénor G. | `AlienorGies` |
+| 3 | #4 | My apps launchpad | Sergio P. | `adripru77-wq` |
+| 4 | #5 | Access requests | Erwan C. | `R1deCannes` |
+| 5 | #6 | Manage access | Beatriz P. | `BeaPucheWork` |
+| 6 | #7 | My vacations | Victoria C. | `vcpdvl` |
+| 7 | #8 | Team calendar | Alice B. | `balice698` |
+| 8 | #9 | Vacations admin | Agathe Z. | `Agathe-eXalt` |
+| 9 | #10 | Admin dashboard | Maria A. | `maria-thm` |
+
+Start with `/dojo-start <issue>`, for example `/dojo-start 2`.
+
 ## During the dojo — what you type
 
 Start once: a new session on the `hub` repo (browser), or `cd hub && claude` (laptop). Your feature is GitHub issue `#N`.

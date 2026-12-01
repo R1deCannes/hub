@@ -1,6 +1,6 @@
 # Feature 2 — SaaS catalog
 
-**Level:** beginner · **Folder:** `src/features/catalog/` · **Shows on:** `/apps` and the `AppDetails` slot on `/apps/[id]`
+**Folder:** `src/features/catalog/` · **Shows on:** `/apps` and the `AppDetails` slot on `/apps/[id]`
 
 ## Friction
 Nobody knows which tools the company pays for, so people buy a second one on a card.
