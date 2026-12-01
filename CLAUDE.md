@@ -13,6 +13,7 @@ the desktop app and claude.ai/code. Nothing to install besides Node.js, git and 
 |---|---|
 | `CLAUDE.md` | these rules |
 | `CONTEXT.md`, `docs/adr/` | the words and the decisions of Hub |
+| `docs/ui.md` | the UI rules, the page patterns and the "done" checklist for every screen |
 | `docs/agents/` | how to use GitHub Issues and the triage labels |
 | `.claude/skills/` | the method: `/grill-with-docs` → `/to-spec` → `/prototype` → `/to-tickets` → `/implement-spec` (see its README) |
 | `.claude/commands/dojo-start.md` | `/dojo-start <issue>`: reads your issue, makes your branch, starts the interview |
@@ -48,8 +49,10 @@ npm run share        # free temporary public URL (Cloudflare quick tunnel)
   catalog words (`CATEGORIES`), leave rules (`LEAVE_KINDS`, `toDay`, `countWorkingDays`, `covers`).
   Use them. Do not write a second version.
 - **Words:** use the terms of `CONTEXT.md` in code, UI and tickets.
-- **UI:** Tailwind and the shadcn/ui components in `src/components/ui/`. Add a new shadcn component
-  with `npx shadcn@latest add <name>` only if your feature needs it, and say so in the PR.
+- **UI:** follow `docs/ui.md` on every screen, prototypes included: its 10 rules, the pattern of
+  your kind of page, and its "done" checklist. Tailwind and the shadcn/ui components in
+  `src/components/ui/` only. Add a new shadcn component with `npx shadcn@latest add <name>` only if
+  your feature needs it, and say so in the PR.
 - **Data is fictional.** Never put a real name, email, client or secret in code, seed or issue.
 - **Git:** one feature = one branch = one pull request into `main`. Never push to `main`.
   Run `npm run check` before you push. Rebase on `main` before merge.
