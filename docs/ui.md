@@ -6,6 +6,30 @@ Read them before `/prototype` and before you build a page. `CLAUDE.md` points ev
 Hub is an internal employee portal, in the spirit of the IT portals on the market: calm, dense,
 fast to scan. People come to do one thing (open an app, ask for access, take a day off) and leave.
 
+## The brand: eXalt, modern and coloured
+
+The theme lives in `src/app/globals.css` and every shadcn component already reads it. A screen
+that only uses the tokens below is on brand without any extra work.
+
+| Token (Tailwind) | Colour | Use it for | Never for |
+|---|---|---|---|
+| `bg-primary`, `text-primary` | violet `#5652FF` | actions, links, the selected tab, focus | decoration |
+| `bg-ink`, `text-ink` | ink `#2E2F9A` | hero bands, the key figure card, dark panels | body text on white |
+| `bg-pink`, `text-pink` | pink `#FF2E9A` | one highlight per screen: a "new" mark, the thing that needs you | buttons |
+| `bg-sun`, `text-sun` | yellow `#FFD93F` | rewards and milestones: "12 days left", an approval | text on white (too light) |
+| `bg-secondary` | soft violet | chips, soft fills, the selected row | |
+| `text-success`, `text-warning`, `text-destructive` | green, amber, red | states only | decoration |
+
+- **Violet acts, ink anchors, pink highlights, sun rewards.** Never two of them on one button.
+- **Type:** Poppins (already loaded). Page titles `text-3xl font-bold tracking-tight`, figures
+  `text-4xl font-bold tabular-nums`, labels `text-sm text-muted-foreground`.
+- **Look:** `rounded-2xl` cards with `border bg-card`, generous padding (`p-5` or `p-6`), primary
+  actions as pill buttons (`className="rounded-full"`), one coloured hero or figure card per page
+  (`bg-ink text-white` or `bg-secondary`), white everywhere else. Calm and dense, like the IT
+  portals on the market. Patterns only, never copy another product.
+- **Colour comes from data and state, not from decoration.** A page with no state to show stays
+  white with one violet action.
+
 ## The 10 rules
 
 1. **Almost textless.** Short labels, numbers, icons. No paragraphs. A page title is 1 to 3 words
@@ -15,22 +39,22 @@ fast to scan. People come to do one thing (open an app, ask for access, take a d
 3. **shadcn/ui only.** Use the components in `src/components/ui/` and Tailwind classes. Missing one?
    `npx shadcn@latest add <name>`, and say so in the pull request. Never hand-build a button,
    an input, a select or a table.
-4. **Theme tokens, never a hex.** `bg-background`, `bg-card`, `text-foreground`,
-   `text-muted-foreground`, `bg-primary`, `bg-secondary`, `bg-muted`, `border`, `text-destructive`.
-   A raw colour (`#…`, `bg-blue-500`) is allowed only for data, for example a category colour.
+4. **Theme tokens, never a hex.** The tokens of "The brand" above, plus `bg-background`, `bg-card`,
+   `text-foreground`, `text-muted-foreground`, `bg-muted`, `border`. A raw colour (`#…`,
+   `bg-blue-500`) is allowed only for data, for example a category colour.
 5. **One look.**
-   - Cards: `rounded-xl border bg-card p-4`.
-   - Page title: `text-2xl font-semibold tracking-tight`. Section title: `font-medium`.
-   - Spacing: `space-y-6` between sections, `gap-3` or `gap-4` inside a grid.
+   - Cards: `rounded-2xl border bg-card p-5`.
+   - Page title: `text-3xl font-bold tracking-tight`. Section title: `text-lg font-semibold`.
+   - Spacing: `space-y-6` between sections, `gap-4` inside a grid.
    - Lists of things to scan are a `Table` on a laptop and cards on a phone.
-6. **Status is always a Badge, with the same tone everywhere.**
+6. **Status is always a Badge, with the same coloured tone everywhere.**
 
    | Status | Badge |
    |---|---|
-   | pending | `variant="outline"` |
-   | approved | `variant="default"` |
-   | rejected | `variant="destructive"` |
-   | cancelled, revoked | `variant="secondary"` |
+   | pending | `<Badge className="bg-warning/15 text-warning">` |
+   | approved, granted | `<Badge className="bg-success/15 text-success">` |
+   | rejected | `<Badge variant="destructive">` |
+   | cancelled, revoked | `<Badge variant="secondary">` |
 
 7. **Every screen has its three states.**
    - **Empty:** one icon, one short line, one action ("No request yet" + "Browse apps").
@@ -61,6 +85,7 @@ fast to scan. People come to do one thing (open an app, ask for access, take a d
 
 - [ ] Looks right at 375 px and at 1280 px.
 - [ ] Only components from `src/components/ui/`, only theme tokens.
+- [ ] On brand: violet actions, one coloured hero or figure card, status badges in their colour.
 - [ ] Empty, loading and error states exist.
 - [ ] Every button works, and every action shows its result.
 - [ ] Every status is a Badge with the tone in rule 6.

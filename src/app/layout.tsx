@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
+import { Poppins } from "next/font/google";
 import { getOptionalUser } from "@/lib/session";
 import { isManager } from "@/lib/roles";
 import { AccountMenu } from "@/features/sso/AccountMenu";
@@ -12,6 +13,9 @@ export const metadata: Metadata = {
 };
 
 export const dynamic = "force-dynamic";
+
+// The eXalt typeface. globals.css maps it to font-sans.
+const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-poppins" });
 
 const MENU = [
   { href: "/", label: "Home" },
@@ -31,7 +35,7 @@ const ADMIN_MENU = [
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const me = await getOptionalUser();
   return (
-    <html lang="en">
+    <html lang="en" className={poppins.variable}>
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
         <header className="border-b">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-4 py-3">
