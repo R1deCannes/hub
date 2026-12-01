@@ -48,7 +48,7 @@ Start once: a new session on the `hub` repo (browser), or `cd hub && claude` (la
 | 21:25 | Review | `/code-review main` then `Fix what the review found.` |
 | 21:35 | Merge | `Rebase on main, run npm run check, push, wait for CI, and squash-merge my PR.` |
 | 21:45 | Deploy and demo | Together, on the facilitator's screen. Open the public link on your phone. |
-| 21:55 | Trophies and feedback | On the dojo page. |
+| 21:55 | Trophies and feedback | Open the dojo page link posted in the group: join, vote, give feedback. |
 
 Low on Claude quota? `/implement #<spec>` instead of `/implement-spec`: one agent, one ticket at a time.
 

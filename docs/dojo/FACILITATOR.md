@@ -17,7 +17,7 @@
 
 | Time | What you do |
 |---|---|
-| 19:00 | Welcome, the objective and what they leave with. Ice-breaker: "Tomorrow you get a very smart intern. What do you hand them?" 30 s each, posted on the dojo page. |
+| 19:00 | Welcome, the objective and what they leave with. Ice-breaker, live: "Tomorrow you get a very smart intern. What do you hand them?" 30 s each, out loud. Note the answers for the close. |
 | 19:10 | The pitch: why, the method, the language quiz, the anatomy of a prompt, Hub and its features, rules and tools, trophies. |
 | 19:25 | "Are you ready?": the 5 checks. Invite whoever is missing: `gh api -X PUT repos/<owner>/hub/collaborators/<user>`. |
 | 19:30 | Everybody types `/dojo-start <issue>`: branch + `/grill-with-docs` on their issue. Walk the room. |
@@ -29,7 +29,7 @@
 | 21:25 | `/code-review main`, fixes. |
 | 21:35 | Merges: first green, first merged. You own `main`. SSO merges last: it turns the guard on. |
 | 21:45 | Merge freeze. Deploy together (below). Demos, 1 minute each, on the public URL. |
-| 21:55 | Trophy votes and reveal, feedback form, close: "What becomes a CLAUDE.md rule tomorrow?" |
+| 21:55 | Post the dojo page link (first time it is shared). Everybody joins, votes and sends feedback. Reveal. Close: "What becomes a CLAUDE.md rule tomorrow?" |
 
 ## Deploy together (21:45, on the projector)
 
