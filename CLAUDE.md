@@ -17,6 +17,8 @@ the desktop app and claude.ai/code. Nothing to install besides Node.js, git and 
 | `docs/agents/` | how to use GitHub Issues and the triage labels |
 | `.claude/skills/` | the method: `/grill-with-docs` → `/to-spec` → `/prototype` → `/to-tickets` → `/implement-spec` (see its README) |
 | `.claude/commands/dojo-start.md` | `/dojo-start <issue>`: reads your issue, makes your branch, starts the interview |
+| `.claude/commands/dojo-wrapup.md` | `/dojo-wrapup`: at 21:35, writes your prompts into your PR for the AI jury |
+| `.claude/commands/dojo-jury.md` | `/dojo-jury`: facilitator only, at 21:50, gives the trophies from GitHub |
 | `.claude/settings.json` | the safe commands run without a prompt; a push to `main` and edits to frozen files are refused |
 
 The facilitator changes a frozen file outside a participant session (ADR-0002).

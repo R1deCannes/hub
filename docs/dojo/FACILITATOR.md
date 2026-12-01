@@ -27,8 +27,11 @@
 | 21:15 | Everybody runs the app and checks "Done if" as employee, manager and admin. |
 | 21:25 | `/code-review main`, fixes. |
 | 21:35 | Merges: `npm run check` green in the session, then merge; first merged wins. You own `main`. SSO merges last: it turns the guard on. |
-| 21:45 | Merge freeze. Deploy together (below). Demos, 1 minute each, on the public URL. |
-| 21:55 | Post the dojo page link (first time it is shared). Everybody joins, votes and sends feedback. Reveal. Close: "What becomes a CLAUDE.md rule tomorrow?" |
+| 21:35 | Everybody runs `/dojo-wrapup`: their prompts go to their PR. |
+| 21:40 | Merge freeze. Deploy together (below). |
+| 21:45 | Demos, 1 minute each, on the live app. Hand vote: "Démo de la soirée". |
+| 21:50 | You run `/dojo-jury`: 5 trophies from GitHub and the session files, with reasons. |
+| 21:55 | Post the dojo page link. Everybody joins. Reveal the jury's trophies, then feedback. Close: "What becomes a CLAUDE.md rule tomorrow?" |
 
 ## Deploy together (21:45, on the projector)
 

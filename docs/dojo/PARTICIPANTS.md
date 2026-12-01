@@ -62,9 +62,10 @@ Start once: a new session on the `hub` repo (browser), or `cd hub && claude` (la
 | 20:15 | Implementation | `/implement-spec #<spec>` — answer its questions. Do not edit files yourself. |
 | 21:15 | Test | `Start the app.` Check every "Done if" as Alice (employee), Maria (manager), Jamil (admin). |
 | 21:25 | Review | `/code-review main` then `Fix what the review found.` |
-| 21:35 | Merge | `Rebase on main, run npm run check, push, and squash-merge my PR.` |
-| 21:45 | Deploy and demo | Together, on the facilitator's screen. Open the public link on your phone. |
-| 21:55 | Trophies and feedback | Open the dojo page link posted in the group: join, vote, give feedback. |
+| 21:35 | Merge | `Rebase on main, run npm run check, push, and squash-merge my PR.` Then `/dojo-wrapup`: your prompts go to your PR for the AI jury. |
+| 21:40 | Deploy | Together, on the facilitator's screen. Open the public link on your phone. |
+| 21:45 | Demo | 1 minute each, on the live app. The room votes for the best demo by hand. |
+| 21:55 | Trophies and feedback | The AI jury gives 5 trophies from GitHub and your session files. Then the feedback on the dojo page. |
 
 Low on Claude quota? `/implement #<spec>` instead of `/implement-spec`: one agent, one ticket at a time.
 
