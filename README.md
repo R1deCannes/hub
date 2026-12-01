@@ -24,6 +24,8 @@ npm run share      # temporary public URL, free, no account
 
 ## Live
 
+**https://exalthub.up.railway.app**
+
 `main` deploys to [Railway](https://railway.com) on every merge: the Next.js app and its SQLite
 database on a persistent volume (ADR-0005). Production start: `npm run start:prod` pushes the
 schema, loads the fictional seed only into an empty database, then starts the app.
