@@ -5,10 +5,18 @@ Claude Code runs git, GitHub, the tests and the app for you.
 
 **Before the session:** send your GitHub username to Jamil, so the facilitator can invite you.
 
-## Before the dojo (20 minutes, at home)
+## Before the dojo
 
-You need a paid Claude plan (Pro minimum, Max is better), a free GitHub account,
-and a laptop with Node.js 20+ and git (macOS, Linux, or Windows with WSL).
+You need a paid Claude plan with Claude Code, and a free GitHub account. Accept the GitHub
+invitation to the repo. Then pick one way to work:
+
+**In the browser (nothing to install).** Open [claude.ai/code](https://claude.ai/code), connect
+your GitHub account, and select the `hub` repo. The skills come with the repo. You cannot open
+`localhost` from the browser: you check your feature on the live Railway URL once it is merged,
+or ask Claude to run the tests and describe what the page shows.
+[How it works](https://code.claude.com/docs/en/claude-code-on-the-web).
+
+**On your laptop (Claude Desktop or the terminal).** You need Node.js 20+ and git.
 
 ```sh
 # 1. Claude Code, then log in with your Claude account
@@ -27,7 +35,7 @@ Check: http://localhost:3000 says "Hello Alice". If not, message the facilitator
 
 ## During the dojo — what you type
 
-Start once: `cd hub && claude`. Your feature is GitHub issue `#N`.
+Start once: a new session on the `hub` repo (browser), or `cd hub && claude` (laptop). Your feature is GitHub issue `#N`.
 
 | Time | Step | You type in Claude Code |
 |---|---|---|

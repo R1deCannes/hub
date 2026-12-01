@@ -35,10 +35,12 @@
 
 1. `gh pr list --repo <owner>/hub --state merged` — read the list aloud.
 2. `gh run list --repo <owner>/hub --branch main --limit 1` — main is green.
-3. `git pull && npm install && npm run db:reset && npm run check`
-4. `npm run build && npm start` in one terminal, `npm run share` in another.
-5. Post the `trycloudflare.com` link in the room chat. Everybody opens it on their phone,
+3. Railway deploys `main` by itself after each merge. Open the service's **Deployments** tab:
+   the last deployment is green and its commit is the last merge.
+4. Post the Railway URL in the room chat. Everybody opens it on their phone,
    signs in with Nova ID and uses the feature of the person on their left.
+5. Railway down? Fallback: `git pull && npm install && npm run db:reset && npm run build && npm start`,
+   then `npm run share` in a second terminal and post the `trycloudflare.com` link.
 
 ## Plan B
 
