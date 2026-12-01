@@ -15,6 +15,12 @@ same SQLite schema, no driver change, no build adapter. The volume keeps the dat
 Most participants work in Claude Code in the browser, where `localhost` does not exist, so the
 live URL is where they see their feature work.
 
+## No CI
+
+The repo runs no GitHub Actions. Each participant runs `npm run check` in their Claude session
+before the merge, and `main` only takes changes through a pull request. Railway deploys `main` on
+every push, so a merge is a release.
+
 ## Considered
 
 - Cloudflare Workers + D1: a free tier and a URL per PR, but Prisma needs the D1 adapter and the

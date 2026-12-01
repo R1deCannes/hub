@@ -27,14 +27,14 @@
 | 20:15 | `/implement-spec`. Help the stuck ones. Watch for edits outside a feature folder. |
 | 21:15 | Everybody runs the app and checks "Done if" as employee, manager and admin. |
 | 21:25 | `/code-review main`, fixes. |
-| 21:35 | Merges: first green, first merged. You own `main`. SSO merges last: it turns the guard on. |
+| 21:35 | Merges: `npm run check` green in the session, then merge; first merged wins. You own `main`. SSO merges last: it turns the guard on. |
 | 21:45 | Merge freeze. Deploy together (below). Demos, 1 minute each, on the public URL. |
 | 21:55 | Post the dojo page link (first time it is shared). Everybody joins, votes and sends feedback. Reveal. Close: "What becomes a CLAUDE.md rule tomorrow?" |
 
 ## Deploy together (21:45, on the projector)
 
 1. `gh pr list --repo <owner>/hub --state merged` — read the list aloud.
-2. `gh run list --repo <owner>/hub --branch main --limit 1` — main is green.
+2. No CI: each person ran `npm run check` in their session before the merge. Ask them.
 3. Railway deploys `main` by itself after each merge. Open the service's **Deployments** tab:
    the last deployment is green and its commit is the last merge.
 4. Post the Railway URL in the room chat. Everybody opens it on their phone,

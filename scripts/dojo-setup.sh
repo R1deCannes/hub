@@ -52,11 +52,11 @@ for u in "$@"; do
   gh api -X PUT "repos/$REPO/collaborators/$u" -f permission=push >/dev/null
 done
 
-echo "→ protect main (PR + green CI)"
+echo "→ protect main (pull request only, no CI)"
 gh api -X PUT "repos/$REPO/branches/main/protection" --input - >/dev/null <<JSON || echo "  (protection refused: set it later, or keep the rule verbal)"
-{"required_status_checks":{"strict":false,"contexts":["check"]},
+{"required_status_checks":null,
  "enforce_admins":false,
- "required_pull_request_reviews":null,
+ "required_pull_request_reviews":{"required_approving_review_count":0},
  "restrictions":null}
 JSON
 

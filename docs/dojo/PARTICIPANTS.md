@@ -46,7 +46,7 @@ Start once: a new session on the `hub` repo (browser), or `cd hub && claude` (la
 | 20:15 | Implementation | `/implement-spec #<spec>` — answer its questions. Do not edit files yourself. |
 | 21:15 | Test | `Start the app.` Check every "Done if" as Alice (employee), Diane (manager), Emile (admin). |
 | 21:25 | Review | `/code-review main` then `Fix what the review found.` |
-| 21:35 | Merge | `Rebase on main, run npm run check, push, wait for CI, and squash-merge my PR.` |
+| 21:35 | Merge | `Rebase on main, run npm run check, push, and squash-merge my PR.` |
 | 21:45 | Deploy and demo | Together, on the facilitator's screen. Open the public link on your phone. |
 | 21:55 | Trophies and feedback | Open the dojo page link posted in the group: join, vote, give feedback. |
 
