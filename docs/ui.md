@@ -65,4 +65,4 @@ fast to scan. People come to do one thing (open an app, ask for access, take a d
 - [ ] Every button works, and every action shows its result.
 - [ ] Every status is a Badge with the tone in rule 6.
 - [ ] Every word matches `CONTEXT.md`.
-- [ ] Checked as Alice (employee), Diane (manager) and Emile (admin).
+- [ ] Checked as Alice (employee), Maria (manager) and Jamil (admin).

@@ -13,7 +13,7 @@ A month view of who is off, with the holidays, so a manager plans around it.
 - [ ] `/calendar` shows one month: a row per person, a column per day, weekends and holidays greyed.
 - [ ] An approved leave paints its days; a pending one shows lighter, for managers and admins only.
 - [ ] I move to the previous and next month, and filter by team.
-- [ ] On 24 November 2026 the seed shows Bilal off.
+- [ ] On 24 November 2026 the seed shows Erwan off.
 
 ## Out of scope
 Export to Google Calendar, meeting rooms.

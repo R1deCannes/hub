@@ -10,7 +10,7 @@ export async function resetDb() {
 }
 
 // The seeded actors, by role. Pass them to your seam functions.
-export const employee = { id: "u-alice", role: "employee" }; // Product, manager: Diane
-export const otherEmployee = { id: "u-chen", role: "employee" }; // Data, manager: Farah
-export const manager = { id: "u-diane", role: "manager" }; // manages Alice and Bilal
-export const admin = { id: "u-emile", role: "admin" };
+export const employee = { id: "u-alice", role: "employee" }; // Product, manager: Maria
+export const otherEmployee = { id: "u-beatriz", role: "employee" }; // Data, manager: Victoria
+export const manager = { id: "u-maria", role: "manager" }; // manages Alice and Erwan
+export const admin = { id: "u-jamil", role: "admin" };

@@ -53,11 +53,12 @@ npm run share        # free temporary public URL (Cloudflare quick tunnel)
   your kind of page, and its "done" checklist. Tailwind and the shadcn/ui components in
   `src/components/ui/` only. Add a new shadcn component with `npx shadcn@latest add <name>` only if
   your feature needs it, and say so in the PR.
-- **Data is fictional.** Never put a real name, email, client or secret in code, seed or issue.
+- **Data is fictional.** The seed people carry the first names of the dojo participants (first name +
+  initial) and nothing else that is real. Never add a real surname, email, client or secret in code, seed or issue.
 - **Git:** one feature = one branch = one pull request into `main`. Never push to `main`.
   Run `npm run check` before you push. Rebase on `main` before merge.
 - **Done** means `npm run check` is green AND each "Done if" was seen working in the running app,
-  with the dev user picker: as an employee (Alice), a manager (Diane) and an admin (Emile).
+  with the dev user picker: as an employee (Alice), a manager (Maria) and an admin (Jamil).
 
 ## Agent skills
 
