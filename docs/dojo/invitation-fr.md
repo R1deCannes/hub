@@ -2,7 +2,7 @@
 
 **Dojo — Construire un produit avec l'IA, de bout en bout**
 
-Mardi 24 novembre 2026 · 19h00–22h00 · en présentiel chez eXalt · 8 consultants (9 max)
+Mardi 1er décembre 2026 · 19h00–22h00 · en présentiel chez eXalt · 9 consultants
 Animé par Jamil Al Shamaa — consultant produit eXalt, Head of Product chez Mobile Club Group.
 
 Le besoin : un login différent pour chaque outil, des liens éparpillés dans les favoris,
@@ -17,7 +17,7 @@ base de connaissance, PRD, design, plan d'implémentation, implémentation, test
 déploiement. Tout se fait dans Claude Code. Product builders, pas vibecoders.
 Pas besoin de savoir coder.
 
-**À envoyer avant le 24 novembre : ton nom d'utilisateur GitHub** (pour l'invitation au repo).
+**À envoyer avant la session : ton nom d'utilisateur GitHub** (pour l'invitation au repo).
 
 **Prérequis :** un compte Claude payant (Pro minimum, Max conseillé), un compte GitHub
 gratuit, un laptop avec les installations faites avant (guide joint, 20 min).

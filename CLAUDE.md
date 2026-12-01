@@ -2,7 +2,23 @@
 
 Hub is the employee portal of Nova Conseil, a fictional consulting firm: sign in once (SSO),
 find the SaaS apps, ask for access, take vacations, and let admins manage it all.
-It is the shared product of a 3-hour dojo: 8 people, 1 repo, 1 feature each.
+It is the shared product of a 3-hour dojo: 9 people, 1 repo, 1 feature each.
+
+## The AI setup of this repo
+
+Everything an agent needs is in the repo, so a fresh clone works the same in the terminal,
+the desktop app and claude.ai/code. Nothing to install besides Node.js, git and `gh`.
+
+| Path | What it gives the agent |
+|---|---|
+| `CLAUDE.md` | these rules |
+| `CONTEXT.md`, `docs/adr/` | the words and the decisions of Hub |
+| `docs/agents/` | how to use GitHub Issues and the triage labels |
+| `.claude/skills/` | the method: `/grill-with-docs` → `/to-spec` → `/prototype` → `/to-tickets` → `/implement-spec` (see its README) |
+| `.claude/commands/dojo-start.md` | `/dojo-start <issue>`: reads your issue, makes your branch, starts the interview |
+| `.claude/settings.json` | the safe commands run without a prompt; a push to `main` and edits to frozen files are refused |
+
+The facilitator changes a frozen file outside a participant session (ADR-0002).
 
 ## Commands
 

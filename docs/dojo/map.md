@@ -1,6 +1,6 @@
 ## Destination
 
-Hub V1, live at 22:00 on 24 November 2026: one product on `main`, every consultant's feature
+Hub V1, live at 22:00 on 1 December 2026: one product on `main`, every consultant's feature
 merged and working, deployed together on a temporary public URL that the whole room opens.
 
 ## Notes

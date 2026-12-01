@@ -13,21 +13,23 @@
    ever used a terminal?" If most say no, use the solo variant (below).
 4. Optional dry run: one feature with the same prompts, on a clock.
 
-## Run of show — Tuesday 24 November 2026, 19:00–22:00
+## Run of show — Tuesday 1 December 2026, 19:00–22:00
 
 | Time | What you do |
 |---|---|
-| 19:00 | The pitch deck (10 slides). Open the map issue on screen. |
-| 19:15 | Everybody starts `/grill-with-docs` on their issue. Walk the room. |
-| 19:35 | `/to-spec`. Check that each spec names its seam and its tests. |
-| 19:50 | `/prototype` for the UI-heavy features (2, 3, 7, 9); the others go on. |
-| 20:00 | `/to-tickets`. Every person has tickets on GitHub at 20:10. |
-| 20:10 | `/implement-spec`. Help the stuck ones. Watch for edits outside a feature folder. |
+| 19:00 | Welcome, the objective and what they leave with. Ice-breaker: "Tomorrow you get a very smart intern. What do you hand them?" 30 s each, posted on the dojo page. |
+| 19:10 | The pitch: why, the method, the language quiz, the anatomy of a prompt, Hub and its features, rules and tools, trophies. |
+| 19:25 | "Are you ready?": the 5 checks. Invite whoever is missing: `gh api -X PUT repos/<owner>/hub/collaborators/<user>`. |
+| 19:30 | Everybody types `/dojo-start <issue>`: branch + `/grill-with-docs` on their issue. Walk the room. |
+| 19:50 | `/to-spec`. Check that each spec names its seam and its tests. Note the sharpest spec. |
+| 20:00 | `/prototype` for the UI-heavy features (2, 3, 7, 9); the others go on. |
+| 20:05 | `/to-tickets`. Every person has tickets on GitHub at 20:15. |
+| 20:15 | `/implement-spec`. Help the stuck ones. Watch for edits outside a feature folder. |
 | 21:15 | Everybody runs the app and checks "Done if" as employee, manager and admin. |
 | 21:25 | `/code-review main`, fixes. |
 | 21:35 | Merges: first green, first merged. You own `main`. SSO merges last: it turns the guard on. |
-| 21:45 | Merge freeze. Deploy together (below). |
-| 21:50 | Demos, 1 minute each, on the public URL. Close: "What becomes a skill or a CLAUDE.md rule tomorrow?" |
+| 21:45 | Merge freeze. Deploy together (below). Demos, 1 minute each, on the public URL. |
+| 21:55 | Trophy votes and reveal, feedback form, close: "What becomes a CLAUDE.md rule tomorrow?" |
 
 ## Deploy together (21:45, on the projector)
 
